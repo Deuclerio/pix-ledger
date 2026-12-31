@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:18
+    environment:
+      POSTGRES_DB: pixledger
+      POSTGRES_USER: pix
+      POSTGRES_PASSWORD: pix
+    ports:
+      - "5432:5432"
+    volumes:
+      - pixledger-data:/var/lib/postgresql/data
+
+volumes:
+  pixledger-data:

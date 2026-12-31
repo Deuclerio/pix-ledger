@@ -1,0 +1,11 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/PixLedger.Api/PixLedger.Api.csproj" />
+    <Project Path="src/PixLedger.Application/PixLedger.Application.csproj" />
+    <Project Path="src/PixLedger.Domain/PixLedger.Domain.csproj" />
+    <Project Path="src/PixLedger.Infrastructure/PixLedger.Infrastructure.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/PixLedger.UnitTests/PixLedger.UnitTests.csproj" />
+  </Folder>
+</Solution>
