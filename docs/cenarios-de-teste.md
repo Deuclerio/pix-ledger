@@ -16,7 +16,7 @@
 | Cenário | Resultado esperado |
 | --- | --- |
 | Transferência válida | origem debita, destino credita, duas partidas, um evento |
-| Segunda chamada com a mesma `Idempotency-Key` | mesma transferência, saldo inalterado |
+| Segunda chamada com a mesma chave de idempotência | mesma transferência, saldo inalterado |
 | Destino igual à origem | `DomainException` |
 | Conta inexistente | `DomainException` |
 | Chave PIX duplicada | `DomainException` |
